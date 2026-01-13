@@ -1,0 +1,21 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.button{
+    background-color: transparent;
+    color: white;
+    height: 71px;
+    width: 201px;
+    border-radius: 21px;
+    border: 3px black solid;
+}
+/* .button:hover{
+    color: yellow;
+    background-color: darkblue;
+
+} */
+.h1{
+    color: orange;
+}

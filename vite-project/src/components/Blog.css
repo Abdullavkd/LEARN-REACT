@@ -1,0 +1,14 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.Blog-div{
+    width: 201px;
+    padding: 21px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    border: 1px white solid;
+    border-radius: 31px;
+    margin: 5px;
+}

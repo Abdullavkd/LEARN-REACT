@@ -1,0 +1,24 @@
+*{
+  border: 0;
+  margin: 0;
+}
+.card-div{
+  height: 201px;
+  width: 201px;
+  background-color: green;
+  margin: 5px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  border-radius: 9px;
+  padding: 11px;
+  box-sizing: border-box;
+}
+.card-h1{
+  color: yellow;
+}
+.card-p{
+  color: white;
+  text-align: center;
+}
