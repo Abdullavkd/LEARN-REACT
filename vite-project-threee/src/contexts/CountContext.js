@@ -1,4 +1,4 @@
 import { createContext } from "react";
 
-const CountContest = createContext();
-export default CountContest;
+const CountContext = createContext();
+export default CountContext;

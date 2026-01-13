@@ -1,5 +1,6 @@
-import { useState } from "react";
+import { useContext } from "react";
+import CountContext from "../contexts/CountContext";
 
 export default function useCount() {
-    const [count, setCount] = useState();
+    return useContext(CountContext);
 }
