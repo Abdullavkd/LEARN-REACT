@@ -20,7 +20,7 @@ export default function PostComponets() {
             <h1>Posts</h1>
             {/* <button onClick={posts}>Hello</button> */}
             <ol>
-                {post.map(val => <Link to={`${val.id}`}><li>{val.title}</li></Link>)}
+                {post.map(val => <Link to={`http://localhost:5175/posts/${val.id}`}><li>{val.title}</li></Link>)}
             </ol>
         </div>
     )
